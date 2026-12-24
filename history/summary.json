@@ -4,17 +4,17 @@
     "url": "https://orsf.sk",
     "icon": "https://icons.duckduckgo.com/ip3/orsf.sk.ico",
     "slug": "web-orsf-sk",
-    "status": "degraded",
-    "uptime": "98.08%",
-    "uptimeDay": "95.07%",
-    "uptimeWeek": "99.30%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "98.08%",
-    "time": 1753,
-    "timeDay": 20645,
-    "timeWeek": 5632,
-    "timeMonth": 2075,
-    "timeYear": 1753,
+    "status": "up",
+    "uptime": "97.99%",
+    "uptimeDay": "71.94%",
+    "uptimeWeek": "95.99%",
+    "uptimeMonth": "99.08%",
+    "uptimeYear": "97.99%",
+    "time": 1749,
+    "timeDay": 13941,
+    "timeWeek": 5065,
+    "timeMonth": 2058,
+    "timeYear": 1749,
     "dailyMinutesDown": {
       "2026-04-18": 18,
       "2026-04-25": 900,
@@ -34,7 +34,7 @@
       "2026-09-12": 5,
       "2026-09-11": 121,
       "2026-10-19": 200,
-      "2026-12-24": 71
+      "2026-12-24": 404
     }
   },
   {
@@ -51,7 +51,7 @@
     "time": 924,
     "timeDay": 401,
     "timeWeek": 649,
-    "timeMonth": 643,
+    "timeMonth": 653,
     "timeYear": 924,
     "dailyMinutesDown": {
       "2026-04-18": 557,
@@ -98,7 +98,7 @@
     "time": 601,
     "timeDay": 223,
     "timeWeek": 349,
-    "timeMonth": 500,
+    "timeMonth": 483,
     "timeYear": 601,
     "dailyMinutesDown": {
       "2026-07-02": 472,
@@ -113,15 +113,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.orsf.sk.ico",
     "slug": "ico-lookup-autofill",
     "status": "up",
-    "uptime": "97.51%",
+    "uptime": "97.52%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.51%",
+    "uptimeYear": "97.52%",
     "time": 696,
     "timeDay": 669,
     "timeWeek": 339,
-    "timeMonth": 386,
+    "timeMonth": 374,
     "timeYear": 696,
     "dailyMinutesDown": {
       "2026-06-23": 202,
@@ -161,7 +161,7 @@
     "time": 1267,
     "timeDay": 838,
     "timeWeek": 622,
-    "timeMonth": 645,
+    "timeMonth": 622,
     "timeYear": 1267,
     "dailyMinutesDown": {
       "2026-07-16": 49,
@@ -184,7 +184,7 @@
     "time": 1252,
     "timeDay": 377,
     "timeWeek": 411,
-    "timeMonth": 502,
+    "timeMonth": 500,
     "timeYear": 1252,
     "dailyMinutesDown": {
       "2026-04-19": 200,
@@ -219,7 +219,7 @@
     "time": 659,
     "timeDay": 211,
     "timeWeek": 317,
-    "timeMonth": 376,
+    "timeMonth": 363,
     "timeYear": 659,
     "dailyMinutesDown": {
       "2026-06-27": 493,
@@ -246,7 +246,7 @@
     "time": 508,
     "timeDay": 948,
     "timeWeek": 733,
-    "timeMonth": 551,
+    "timeMonth": 555,
     "timeYear": 508,
     "dailyMinutesDown": {}
   }
